@@ -1,0 +1,1 @@
+Nahraj addons.xml, addons.xml.md5 a repository.czkino-1.0.1.zip do slozky repository na GitHubu. ZIP doplnku vloz do repository/plugin.video.czkino/plugin.video.czkino-0.2.2.zip. Potom nainstaluj repository.czkino-1.0.1.zip v Kodi.
