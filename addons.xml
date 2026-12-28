@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+<addon id="plugin.video.czkino" name="CZ Kino" version="0.2.2" provider-name="CZ Kino"><requires><import addon="xbmc.python" version="3.0.0"/></requires><extension point="xbmc.python.pluginsource" library="default.py"><provides>video</provides></extension><extension point="xbmc.addon.metadata"><summary lang="en_GB">CZ Kino katalog TMDB</summary><description lang="en_GB">Katalog filmů a seriálů</description><platform>all</platform><license>MIT</license></extension></addon>
+
+<addon id="repository.czkino" name="CZ Kino - aktualizace" version="1.0.0" provider-name="CZ Kino">
+<extension point="xbmc.addon.repository" name="CZ Kino">
+<dir><info>https://raw.githubusercontent.com/davsa444/cz-kino/main/repository/addons.xml</info>
+<checksum>https://raw.githubusercontent.com/davsa444/cz-kino/main/repository/addons.xml.md5</checksum>
+<datadir zip="true">https://raw.githubusercontent.com/davsa444/cz-kino/main/repository/</datadir></dir>
+</extension><extension point="xbmc.addon.metadata"><summary lang="en_GB">CZ Kino updates</summary><description lang="en_GB">Update repository for CZ Kino</description><platform>all</platform><license>MIT</license></extension>
+</addon>
+</addons>
